@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chaveirojsoceanico.com.br/sitemap.xml
